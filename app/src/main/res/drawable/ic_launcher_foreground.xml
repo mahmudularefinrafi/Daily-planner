@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="18"
+        android:translateY="18">
+        <!-- Main Card Outer Frame -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M16,12 C13.79,12 12,13.79 12,16 L12,56 C12,58.21 13.79,60 16,60 L56,60 C58.21,60 60,58.21 60,56 L60,16 C60,13.79 58.21,12 56,12 L16,12 Z M16,20 L56,20 L56,56 L16,56 L16,20 Z" />
+        <!-- Top Calendar Header Bar -->
+        <path
+            android:fillColor="#38BDF8"
+            android:pathData="M16,16 L56,16 L56,24 L16,24 Z" />
+        <!-- Bold Checkmark inside planner -->
+        <path
+            android:fillColor="#10B981"
+            android:pathData="M24,38 L31,45 L48,28 L51,31 L31,51 L21,41 Z" />
+    </group>
+</vector>

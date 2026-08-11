@@ -1,0 +1,6 @@
+{
+  "name": "Daily Planner",
+  "description": "A modern, premium daily planner, task manager, habit tracker, and Pomodoro focus app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
